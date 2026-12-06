@@ -24,3 +24,5 @@ I build bite-sized games for PC and mobile web, and experiment with local LLMs a
 - [retro-sfx](https://github.com/Gamttae/retro-sfx) `v0.1.0` — Zero-dependency procedural 8-bit/retro game SFX synthesizer CLI (WAV output, seeds, JSON presets)
 - [jsonl-dataset-lint](https://github.com/Gamttae/jsonl-dataset-lint) `v0.1.0` — Zero-dependency CLI to lint, deduplicate, and check train/val leakage in LLM fine-tuning `.jsonl` datasets
 - [glb-budget-check](https://github.com/Gamttae/glb-budget-check) `v0.1.0` — Zero-dependency `.glb`/`.gltf` 3D asset inspector and CI budget gate (triangles, draw calls, textures, bones, bytes)
+- [gguf-inspect](https://github.com/Gamttae/gguf-inspect) `v0.1.0` — Zero-dependency GGUF v2/v3 model file inspector and diff CLI (metadata KV, chat templates, per-tensor quantization breakdown)
+- [rag-chunk-lint](https://github.com/Gamttae/rag-chunk-lint) `v0.1.0` — Zero-dependency RAG chunk quality linter (RCL001–008) and chunking strategy benchmark CLI

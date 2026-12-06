@@ -1,4 +1,4 @@
-Hi, I'm **Tae-kyung** — a developer at a small indie game studio in Seoul.
+Hi, I'm **Tae-kyung** — an indie game developer based in Seoul.
 
 I build bite-sized games for PC and mobile web, and experiment with local LLMs and AI agent workflows.
 

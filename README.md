@@ -8,9 +8,11 @@ I build bite-sized games for PC and mobile web, and experiment with local LLMs a
 - Local LLM & developer workflow tooling (Python)
 
 **Open Source**
-- [gguf-fit](https://github.com/Gamttae/gguf-fit) — Estimate GGUF weights, KV cache, and runtime memory against your VRAM
-- [llm-speed-diff](https://github.com/Gamttae/llm-speed-diff) — Benchmark and compare TTFT, TPS, and cost across OpenAI-compatible LLM APIs
-- [canvas-dpi-fix](https://github.com/Gamttae/canvas-dpi-fix) — Exact pointer coordinate mapping & crisp HiDPI handling for HTML5 Canvas
-- [cjk-font-subset](https://github.com/Gamttae/cjk-font-subset) — Lightweight CLI to trim CJK/Korean web fonts to used glyphs
-- [srt-vtt-clean](https://github.com/Gamttae/srt-vtt-clean) — Turn Whisper output and YouTube auto-captions into readable sentences and paragraphs
-- [unity-build-size](https://github.com/Gamttae/unity-build-size) — Read Unity's Build Report to see what is in a build, and what grew since the last one
+- [cjk-font-subset](https://github.com/Gamttae/cjk-font-subset) `v0.1.1` — Lightweight CLI to trim CJK/Korean web fonts to used glyphs
+- [gguf-fit](https://github.com/Gamttae/gguf-fit) `v0.1.2` — Check if a GGUF model fits your VRAM & RAM with partial offload estimates before downloading
+- [llm-speed-diff](https://github.com/Gamttae/llm-speed-diff) `v0.1.2` — Benchmark and diff local/remote OpenAI-compatible LLM streaming speed with answer checks
+- [canvas-dpi-fix](https://github.com/Gamttae/canvas-dpi-fix) `v0.1.2` — Crisp HiDPI/5K HTML5 canvas scaling and accurate pointer coordinate mapping
+- [srt-vtt-clean](https://github.com/Gamttae/srt-vtt-clean) `v0.1.1` — Clean Whisper/YouTube SRT & VTT transcripts into readable Markdown, text, or SRT
+- [unity-build-size](https://github.com/Gamttae/unity-build-size) `v0.1.1` — Parse Unity Editor.log build reports, diff builds, and enforce size budgets in CI
+- [context-pack](https://github.com/Gamttae/context-pack) `v0.1.0` — Pack a codebase into a token-budgeted LLM prompt with AST signature fallback and secret redaction
+- [sprite-sheet-pack](https://github.com/Gamttae/sprite-sheet-pack) `v0.1.0` — Zero-dependency PNG sprite atlas packer with trim, extrude, dedupe, and JSON/CSS/Godot/Unity export
